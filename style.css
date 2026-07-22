@@ -1,0 +1,86 @@
+*{
+    margin : 0;
+    padding : 0;
+    box-sizing : border-box;
+}
+
+body{
+    font-family : serif;
+
+    /* 横スクロールがでないようにする */
+    overflow-x : hidden;
+}
+
+/* ================================
+    ファーストビュー
+================================== */
+.fv{
+    width : 100%;
+    background-color : #ffffff;
+}
+
+.fv-container{
+    /* 横並びのコントロールの主役にサイズの指定をする */
+    width : 100%;
+    max-width : 1920px;
+    height : 900px;
+
+    /* 全体が左に寄らないように中央寄せ */
+    margin : 0 auto;
+
+    display : flex;
+    justify-content : space-between;
+    align-items : center;
+
+    /* 余裕を持たせるためにある程度空ける */
+    padding-left : 10%;
+}
+
+/* テキストボックスの幅を少し制限して、画像とぶつからないようにする */
+.fv-textbox{
+    flex : 1;
+    max-width : 600px;
+}
+
+.fv-logo{
+    /* 空白があるならフォントに'を忘れずに */
+    font-family : 'Times New Roman';
+
+    font-size : 24px;
+    color : #b89874;
+    margin-bottom : 30px;
+
+    /* 文字間を少し空ける */
+    letter-spacing : 0.1em;
+}
+
+.fv-title{
+    font-size : 48px;
+    font-weight : Bold;
+    color : #333333;
+    line-height : 1.5;
+    margin-bottom : 30px;
+
+    /* 変な部分で改行されないように固定 */
+    white-space : nowrap;
+}
+
+.fv-sub{
+    font-size : 18px;
+    color : #666666;
+    letter-spacing : 0.05em;
+}
+
+/* 画像にも高さいっぱいにきれいに収まるように指定 */
+.fv-imgbox{
+    flex : 1;
+    display : flex;
+    justify-content : flex-end;
+    height : 100%;
+}
+
+.fv-img{
+    height : 100%;
+    width : auto;
+    object-fit : cover;
+}
