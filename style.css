@@ -320,3 +320,77 @@ body{
     /* 中央の点線から離す */
     padding-left : 40px;
 }
+
+/* ================================
+    お問い合わせ・CTA
+================================== */
+.cta{
+    width : 100%;
+    background-color : #ffffff;
+    padding : 120px 40px;
+    box-sizing : border-box;
+}
+
+.cta-container{
+    width : 100%;
+    max-width : 1200px;
+    margin : 0 auto;
+    background-color : #091e52;
+    border-radius : 10px;
+    padding : 40px;
+    text-align : center;
+}
+
+.cta-copy{
+    color : #ffffff;
+    font-size : 30px;
+    margin-bottom : 20px;
+}
+
+.cta-info{
+    margin-bottom : 40px;
+}
+
+.cta-tel{
+    color : #ffffff;
+    font-size : 40px;
+}
+
+.cta-tel a{
+    text-decoration : none;
+    color : #ffffff;
+}
+
+.cta-time{
+    color : #ffffff;
+    font-size : 40px;
+}
+
+/* 外側の箱（.cta-btn）は位置調整だけに専念させます */
+.cta-btn{
+    width : 90%;
+    max-width : 500px;
+    margin : 0 auto;
+}
+
+.cta-word{
+    /* ボタン全体をクリック可能にする */
+    display : block;
+    width : 100%;
+    color : #ffffff;
+    text-decoration : none;
+    font-size : clamp(20px,3vw,40px);
+    font-weight : bold;
+    padding : 15px 10px;
+
+    /*　影やグラデーションなどは文字側につける */
+    background : linear-gradient(#cebea1 , #c5a059);
+    box-shadow : 0 0 20px rgba(197,160,89,0.6);
+    border-radius : 100px;
+    transition : all 0.3s ease;
+}
+
+.cta-word:hover{
+    transform : translateY(-5px);
+    box-shadow : 0 0 30px rgba(197,160,89,0.9);
+}
