@@ -84,3 +84,77 @@ body{
     width : auto;
     object-fit : cover;
 }
+
+/* ================================
+    お悩み共感セクション
+================================== */
+.trouble{
+    width : 100%;
+    background-color : #f7f5f2;
+}
+
+.trouble-container{
+    width : 100%;
+    max-width : 1920px;
+    padding : 120px 0;
+}
+
+.trouble-header{
+    text-align : center;
+}
+
+.trouble-title{
+    font-size : 85px;
+    font-weight : bold;
+    color : #333333;
+    letter-spacing : 10px;
+}
+
+.trouble-sub{
+    font-size : 40px;
+    color : #333333;
+    letter-spacing : 5px;
+    margin-bottom : 20px;
+}
+
+.trouble-flex{
+    display : flex;
+    align-items : center;
+    flex-direction : column;
+    gap : 30px;
+    margin-bottom : 20px;
+}
+
+.trouble-card{
+    background-color : #bbbbbb;
+    border-radius : 10px;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+
+    /*　カードを同じ大きさにする */
+    width : 90%;
+    max-width : 1000px;
+    box-sizing : border-box;
+}
+
+.trouble-check{
+    color : #8c765c;
+    margin-right : 10px;
+}
+
+.trouble-card-text{
+    color : #333333;
+    font-size : 30px;
+
+    /* マージンではなくパディングでコントロール */
+    padding : 20px 40px;
+}
+
+.trouble-text{
+    text-align : center;
+    font-size : 38px;
+    letter-spacing : 5px;
+}
+
+.trouble-text-bold{
+    font-weight : bold;
+}
