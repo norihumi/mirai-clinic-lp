@@ -158,3 +158,94 @@ body{
 .trouble-text-bold{
     font-weight : bold;
 }
+
+/* ================================
+    特徴・強み
+================================== */
+.features{
+    width : 100%;
+    background-color : #ffffff;
+}
+
+.features-container{
+    width : 100%;
+    max-width : 1200px;
+    /* height : 900px;  ←【削除】高さを固定するのをやめて自動で伸び縮みさせます */
+    padding : 120px 20px;
+    margin : 0 auto;
+
+    /* お守り */
+    box-sizing : border-box;
+}
+
+.features-title{
+    font-size : 85px;
+    font-weight : bold;
+    color : #333333;
+    letter-spacing : 10px;
+    text-align : center;
+}
+
+.features-sub{
+    font-size : 40px;
+    color : #333333;
+    letter-spacing : 5px;
+    margin-bottom : 50px;
+    text-align : center;
+}
+
+.features-flex{
+    display : flex;
+    justify-content : center;
+    /* align-items : center; ➔ 【削除】これを消すことで、カードの高さが綺麗に統一されます */
+    gap : 30px;
+}
+
+.features-card{
+    position : relative;
+    background-color : #bbbbbb;
+    border-radius : 10px;
+    box-shadow : 0 10px 10px rgba(0,0,0,0.1);
+
+    /* 【重要】3つの箱の横幅を完全に均等にし、同じサイズに揃える設定 */
+    flex : 1;
+
+    /* 【調整】中身（写真や文字）のまわりに綺麗な余白を均等に作る */
+    padding : 40px 20px 30px 20px; 
+    box-sizing: border-box;
+}
+
+.features-badge{
+    position : absolute;
+    font-size : 20px;
+    top : -15px;
+    left : 50%;
+    transform : translateX(-50%);
+    color : #ffffff;
+    background-color : #091e52;
+    padding : 5px 10px;
+    border-radius : 5px;
+}
+
+.features-img{
+/* 【重要】写真のサイズをガチガチに固定するのをやめます */
+    /* グレーの親の箱（カード）の横幅にピッタリ合わせる */
+    width : 100%;
+
+    /* 写真の縦幅（高さ）だけを固定する */
+    height : 230px;
+
+    /* これで写真が歪まずに綺麗な比率で切り抜かれます */
+    object-fit : cover;
+    border-radius : 10px;
+
+    /* padding : 30px 20px;  ←【削除】画像自体の余白はバグの原因になるので消します */
+
+    /* 写真から下の文字までのスキマをあける */
+    margin-bottom: 20px;
+}
+
+.features-text{
+    text-align : center;
+    font-size : 30px;
+}
