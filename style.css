@@ -80,9 +80,11 @@ body{
 }
 
 .fv-img{
-    height : 100%;
-    width : auto;
-    object-fit : cover;
+    height : auto;
+    max-width : 100%;
+    display : block;
+    margin : 0 auto;
+    object-fit : contain;
 }
 
 /* ================================
@@ -393,4 +395,135 @@ body{
 .cta-word:hover{
     transform : translateY(-5px);
     box-shadow : 0 0 30px rgba(197,160,89,0.9);
+}
+
+/* ================================
+    レスポンシブ
+================================== */
+@media screen and (max-width : 768px){
+
+    /* 全セクション共通：上下の余白をスマホ用にコンパクト化 */
+    .trouble, .features, .menu, .cta {
+        padding: 60px 20px;
+    }
+
+    /* ============================
+        ファーストビュー
+    ============================= */
+    .fv {
+        height: auto;
+        min-height: 100dvh; /* スマホ画面いっぱいの高さ */
+        padding: 60px 20px 40px; /* 上下の余白をスマホ用にコンパクトに */
+        box-sizing: border-box;
+    }
+
+    /* ② 見出し・キャッチコピーのサイズ調整 */
+    .fv-title {
+        font-size: 36px;       /* スマホで1〜2行に綺麗に収まるサイズ */
+        line-height: 1.3;
+        letter-spacing: 2px;
+        margin-bottom: 15px;
+    }
+
+    .fv-sub {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    /* ③ コンテンツの並び替え（必要に応じて） */
+    .fv-container {
+        flex-direction: column; /* 横並びから縦並びに変換 */
+        text-align: center;     /* スマホは中央寄せにすると綺麗にまとまりやすい */
+    }
+
+    /* ============================
+        お悩み共感
+    ============================= */
+    .trouble-title{
+        font-size : 40px;
+    }
+
+    .trouble-sub{
+        font-size : 20px;
+    }
+
+    .trouble-card-text{
+        font-size : 18px;
+    }
+
+    .trouble-text{
+        font-size : 18px;
+    }
+
+    /* ============================
+        特徴・こだわり
+    ============================= */
+    .features-title{
+        font-size : 40px;
+    }
+
+    .features-sub{
+        font-size : 20px;
+    }
+
+    .features-flex{
+        flex-direction : column;
+        gap : 30px;
+    }
+
+    .features-text{
+        font-size : 18px;
+    }
+
+    /* ============================
+        メニュー・料金
+    ============================= */
+    .menu-title{
+        font-size : 40px;
+    }
+
+    .menu-sub{
+        font-size : 20px;
+    }
+
+    .menu-box{
+        padding : 30px 15px;
+    }
+
+    .menu-name{
+        font-size : 18px;
+        padding-right : 15px;
+    }
+
+    .menu-price{
+        font-size : 18px;
+        padding-left : 15px;
+    }
+
+    /* ============================
+        お問い合わせ・CTA
+    ============================= */
+    .cta-container{
+        padding : 40px 20px;
+    }
+    .cta-copy{
+        font-size : 20px;
+    }
+
+    .cta-tel{
+        font-size : 26px;
+    }
+
+    .cta-time{
+        font-size : 18px;
+    }
+
+    .cta-btn{
+        width : 100%;
+    }
+
+    .cta-word{
+        font-size : 22px;
+        padding : 15px 0;
+    }
 }
